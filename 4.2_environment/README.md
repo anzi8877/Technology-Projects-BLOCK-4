@@ -78,6 +78,6 @@ Second, introduce discounted "carbon-aware" compute tiers that automatically shi
 • Lightweight Model Routing: Automatically direct routine queries to smaller, distilled models and offer optional "eco-mode" toggles for concise outputs without sacrificing response quality.
 
 • Granular Impact Reporting: Publish transparent, query-level energy and water consumption metrics to foster accountability and help users make sustainable choices.
-
+![Carbon aware computing for datacenters](https://luiscruz.github.io/green-ai/img/radovanovi-carbon.svg)
 
 
